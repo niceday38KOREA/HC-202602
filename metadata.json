@@ -1,0 +1,6 @@
+{
+  "name": "고등학교 교육과정 선택 가이드 및 AI 진단기",
+  "description": "용인홍천고등학교 학생들의 개인별 수강신청 전용 QR 및 개별 주소 간편 조회, 안전한 계정 보안 수칙 및 공식 진로진학 사이트 가이드 포털",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
